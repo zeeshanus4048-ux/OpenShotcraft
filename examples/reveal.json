@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "fps": 24,
+  "resolution": [1920, 1080],
+  "shots": [
+    {
+      "id": "discover",
+      "frames": 72,
+      "subject": "A single object on a plinth",
+      "purpose": "Establish silhouette, position and scale before revealing detail.",
+      "start": {"position": [5, -7, 3], "target": [0, 0, 0.8], "lens_mm": 40},
+      "end": {"position": [3, -5, 2.3], "target": [0, 0, 1], "lens_mm": 40},
+      "ease": "smootherstep"
+    },
+    {
+      "id": "detail",
+      "frames": 72,
+      "subject": "A deliberate detail of the same object",
+      "purpose": "Cut to a close view that reveals new information.",
+      "start": {"position": [2.4, -3, 1.8], "target": [0, 0, 1.1], "lens_mm": 60},
+      "end": {"position": [2.4, -3, 1.8], "target": [0, 0, 1.1], "lens_mm": 60},
+      "ease": "smoothstep"
+    }
+  ]
+}

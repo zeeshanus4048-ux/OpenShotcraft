@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openshotcraft"
+version = "0.1.0"
+description = "Frame-exact camera direction and local video preflight for documentary animation"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+openshotcraft = "openshotcraft.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["openshotcraft*"]
